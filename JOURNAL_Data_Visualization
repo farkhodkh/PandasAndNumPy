@@ -1,0 +1,8 @@
+## Basic Data Visualization
+
+We can vizualize a DataFrame by using the .plot() method. This creates a line chart by default, using the row index as x-axis and plotting each numerical column as separate series on the y-axis
+
+## Chart formatting
+We can modify the chart formatting by using .plot() method arguments
+
+![alt text](ChartFormatting.png)
