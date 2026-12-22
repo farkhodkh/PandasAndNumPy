@@ -6,3 +6,9 @@ We can vizualize a DataFrame by using the .plot() method. This creates a line ch
 We can modify the chart formatting by using .plot() method arguments
 
 ![alt text](ChartFormatting.png)
+
+We can leverage subplots to create a separate chart for each series. There is severalsubplot options to be used: 
+
+1. layout - lets specify the rows and columns for the subplot
+2. sharey & sharex - lets set consistent axes accross the subplots
+3. title - can map list of specified titles to each subplot
