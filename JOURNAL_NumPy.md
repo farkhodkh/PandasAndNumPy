@@ -77,3 +77,17 @@ Array agrigation methods lets calculate metrics like sum, mean, and max
 6. percentile(array, n) - returns a value in the n th percentile in an array
 7. unique(array) - returns unique values in an array
 8. sort() - sorts array items 
+
+## Vectorization and Broadcasting
+
+Vectorization is a process of pushing array operations into optimized C code, which is easier to write and more efficient than writing for loops. So I've alluded to this a little bit, but Python is actually built on top of the C language. The C language is a very challenging language to write, but it gives the user great control over things like memory management, and efficiency. So what NumPy and Pandas have done is write convenient functions for us that push a lot of the operations that we'd normally perform in Python down into the C language, which provide immense efficiency benefits.
+
+Python vectorization is the practice of replacing explicit Python for loops with batch operations executed simultaneously on entire arrays or data series. Using scientific libraries like NumPy and pandas, these operations are delegated to pre-compiled C, C++, or Fortran code rather than running through the slower Python interpreter.
+
+Converting and multipying two arrays ~86 times faster!
+
+TIP: Use vectorized operations whenever possible when multiplying data, and avoid writing loops!
+
+Broadcasting is what allows us to perform vectorized operations with arrays of different sizes where NumPy will expand the smaller array to quote unquote fit the larger one. And so the simplest example of this is looking at single values, also known as scalars which can be broadcast into arrays of any dimension. 
+1. Single values (scalars) can be broadcasted into array of any dimensions 
+2. Dimensions with a length greater than one must be the same size
